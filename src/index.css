@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', sans-serif;
+    --font-manrope: 'Manrope', sans-serif;
+    --font-instrument: 'Instrument Sans', sans-serif;
+    --font-space: 'Space Grotesk', monospace, sans-serif;
+    --font-sans: 'Manrope', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #050608;
+    color: #f3f4f6;
+  }
+}
+
+/* Modern automotive grotesk display utilities */
+.font-cinzel,
+.font-display {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-manrope {
+  font-family: 'Manrope', sans-serif;
+}
+
+.font-instrument {
+  font-family: 'Instrument Sans', sans-serif;
+}
+
+.font-space {
+  font-family: 'Space Grotesk', monospace, sans-serif;
+}
+
+.font-sans-clean {
+  font-family: 'Manrope', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #090a0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #262930;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f4450;
+}
+
+/* Radial luxury gradients for backdrops */
+.bg-radial-luxury {
+  background: radial-gradient(circle at 50% 30%, rgba(30, 35, 45, 0.45) 0%, rgba(6, 7, 9, 0.95) 75%);
+}
+
+.bg-radial-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(212, 163, 89, 0.08) 0%, transparent 60%);
+}
+
+.bg-gradient-sheen {
+  background: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0) 100%);
+}
+
+/* Subtle glow */
+.text-glow {
+  text-shadow: 0 0 24px rgba(255, 255, 255, 0.25);
+}
+
+.text-glow-gold {
+  text-shadow: 0 0 20px rgba(234, 179, 8, 0.35);
+}
+
+/* Glass panel */
+.glass-panel {
+  background: rgba(13, 15, 20, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
